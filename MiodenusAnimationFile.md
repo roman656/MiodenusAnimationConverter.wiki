@@ -1,4 +1,5 @@
 Miodenus Animation File
 
 Разделы:
-[AnimationInfo](Animation Info)
+
+[AnimationInfo](Animation-Info)
